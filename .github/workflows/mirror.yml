@@ -1,0 +1,28 @@
+name: mirror
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: mirror
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - id: copy
+        run: python3 mirror.py
+        continue-on-error: true
+      - name: Commit what is new
+        run: |
+          git add batches
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Batches up to $(ls batches/*/*.json | sed 's/.*\///; s/\.json//' | sort | tail -1)"
+          git push
+      - name: Fail when something did not match
+        if: steps.copy.outcome == 'failure'
+        run: exit 1
