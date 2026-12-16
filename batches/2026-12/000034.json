@@ -1,0 +1,29 @@
+{
+ "id": 34,
+ "root": "f8eea2b3582ef6232094dfdd12ff0aedd1833146fda6bab074e94eb093b53dec",
+ "closed_at": "2026-12-16T19:15:42.478Z",
+ "picks": [
+  {
+   "id": 19280,
+   "hash": "86180a0c28b025b69ae84a8c5cc6b38c41d393a58e85c7bfe66c02e281015c76"
+  },
+  {
+   "id": 19281,
+   "hash": "c5975643ac5a14f33a14fc44a90290ad893aa1cdc4e93ba5961276250a5ea24d"
+  },
+  {
+   "id": 19282,
+   "hash": "7efab25fbb18273f7d87a8ec704549dffb820ec15ad43e0277da10bb70fcc886"
+  }
+ ],
+ "log": [
+  {
+   "id": 19250,
+   "hash": "52ae038fd433a6dc437ece6113eff049ac6e320aa8ed6585bd525fd2305efb2d"
+  },
+  {
+   "id": 19251,
+   "hash": "df71c0c8e7d158a5ba8d41fc3ed728db087a4930235e30d1d50d8e2c17bda878"
+  }
+ ]
+}
