@@ -1,0 +1,33 @@
+{
+ "id": 26,
+ "root": "b5f2e2e6b827c13dcf3129dc14740946e193055ee50ef2b14b72e0750d6d422d",
+ "closed_at": "2026-12-16T06:42:15.661Z",
+ "picks": [
+  {
+   "id": 19259,
+   "hash": "db3e5965784b68d746c766be17cd3b7de917d975106faba47f18ee6b19742643"
+  }
+ ],
+ "log": [
+  {
+   "id": 19211,
+   "hash": "d52b685091496a0e4369c6063ac12ae18b0f26a942be4da97d576e6acd654366"
+  },
+  {
+   "id": 19212,
+   "hash": "0aa27b8c7b149999f8d292a90ccc2e7a4bf22f2d3800d38afcf0824f5966d1c6"
+  },
+  {
+   "id": 19213,
+   "hash": "509ea1e638af2fa12a7e876b17eafaf310e3465fe1221570772ffe7eaca29322"
+  },
+  {
+   "id": 19214,
+   "hash": "30bf4a4de8d8e0d70b609f5725b6215669e51ef58d10879ffe633e4ed191c36c"
+  },
+  {
+   "id": 19215,
+   "hash": "3b2b06c6762417476c30ee78bdefc6d78312d6abdd92b91b709aab68f6971d6c"
+  }
+ ]
+}

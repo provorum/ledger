@@ -1,0 +1,84 @@
+{
+ "id": 14,
+ "root": "30c35f57c32ec669feb4ee3171932555a40aefa4b11c8621853796880d998832",
+ "closed_at": "2026-12-15T18:39:52.686Z",
+ "picks": [
+  {
+   "id": 19147,
+   "hash": "26d71b91661f5481c2631bd7eafe5a34ea74e2c24086355c235e094e5175db8a"
+  },
+  {
+   "id": 19148,
+   "hash": "c6b1ffd1bac29b0be058f741e7d5d4d904c359bf3d64fdfed494d03fd9831359"
+  },
+  {
+   "id": 19149,
+   "hash": "c53f0d80e30b209fd402ea453d655b4010d22086f4f810a61da9fb3f881ef2aa"
+  },
+  {
+   "id": 19150,
+   "hash": "911560812dacd0115548e2914687eb8c608bdeb9b1947321f826e02ef73b764c"
+  },
+  {
+   "id": 19151,
+   "hash": "1bd13da4568e035e15ff5072a37ed261445039a8214fd1e06cd7612b4bfb74a4"
+  },
+  {
+   "id": 19152,
+   "hash": "85dfecb027dcf0f16c9498f585d74edbffa26d9a29fae78f11954e0d5d012f9a"
+  },
+  {
+   "id": 19153,
+   "hash": "575ff829efafcfcf2799fc5b95951ca6e94ab26506ec4f073f0e2bdd9f397102"
+  },
+  {
+   "id": 19154,
+   "hash": "4f68ab51a00557189a4d08c3817d53ffe83febc6d12820f36d83291861707a7f"
+  },
+  {
+   "id": 19155,
+   "hash": "57a3ffcd05f70b07546a3e227e4ca6b350e81e8ecb89cb601f700421d4cf781d"
+  },
+  {
+   "id": 19156,
+   "hash": "40a80b299263814e0c5d7c190b0195e34d1d7f4d110d173fb9901c489114b790"
+  },
+  {
+   "id": 19157,
+   "hash": "7c7f983f2c0c40077b64377e7c9c75ea32c04b84749e043e52c44ea9de1c2abb"
+  },
+  {
+   "id": 19158,
+   "hash": "98d616914c8bd873a27413693f90be12d61c8dc222ae96708f88159625b800b1"
+  },
+  {
+   "id": 19159,
+   "hash": "1db9afb15e74c6208da669b181048cf864d1ae9130a17135be4a2021f38a4477"
+  },
+  {
+   "id": 19160,
+   "hash": "d5714c738e8f0c864815bf11959b35438f9eae690860fd0223f9fcf759a56d8a"
+  },
+  {
+   "id": 19161,
+   "hash": "56f81b010c742a772fc98d45c49eaf158cd771b47d7a63bde8206e4842b84a0c"
+  },
+  {
+   "id": 19162,
+   "hash": "2eeb7835666fc6775a5a7373fab8918a5572892f30dfc52d5c02a17f4ad59ce1"
+  },
+  {
+   "id": 19163,
+   "hash": "7367a67c00781d44a366793a8f4cccffde73089f78e914d0473cf5dc7142c53b"
+  },
+  {
+   "id": 19164,
+   "hash": "49c43f81e7c23d8b5bdcff94fda50cae85139e0fe74d67533a4293101456dc73"
+  },
+  {
+   "id": 19165,
+   "hash": "8e2d81ec6d528a5f38540d6dab7bf738539e2286ccad68f23e33c71051af96e4"
+  }
+ ],
+ "log": []
+}
