@@ -1,0 +1,80 @@
+{
+ "id": 52,
+ "root": "dee1f26d7cee99df3a25d906ecd708eefa7512dfbf0aac6cdd08cf8c08540878",
+ "closed_at": "2026-12-17T23:34:25.394Z",
+ "picks": [
+  {
+   "id": 19398,
+   "hash": "2553119468e3146a722bcdde44f8f1175e42d99e593ecb8b3e48ccd7124425e0"
+  },
+  {
+   "id": 19399,
+   "hash": "8adf236d8978570a6a11d4b4ac8b44ac2a9d453924534cc12f2313d1c6e86634"
+  },
+  {
+   "id": 19400,
+   "hash": "585cd2804bcdefc0bff86c8a7f5d3c6957c662487c816a8a3013fa14729c929d"
+  },
+  {
+   "id": 19401,
+   "hash": "7384b3dfa6bd4cd86c08e2809ec6c811f11da1eb9fe592934a9370659740987b"
+  },
+  {
+   "id": 19402,
+   "hash": "e2c2bcd016e4abd6952c2a6de079351983d2156fa06d5225907d1108eba8e7d0"
+  },
+  {
+   "id": 19403,
+   "hash": "62bb168fc37665f5b588e6640971664773b0c055c99b380cc9cdcd791f3444c0"
+  },
+  {
+   "id": 19404,
+   "hash": "77f59a9fe0f722496b739cdfec1014870060844fc494d021e6f29b463ff1f69c"
+  },
+  {
+   "id": 19405,
+   "hash": "30954ad7c5ee9a77918f6d4aeebce15123c6e3bdf81d4b921b70a86f88c62c66"
+  },
+  {
+   "id": 19406,
+   "hash": "990de99b11ad86f188ea1e4bbcdfd695f741bea6228fed32451fbb00747ce75c"
+  },
+  {
+   "id": 19407,
+   "hash": "2d7b634303198102d7fb358c940930e82891c82369c6f547508c5750db1bd4e1"
+  },
+  {
+   "id": 19408,
+   "hash": "cb0d22f9e0acd252be5a89a3c5c9fa1d03b391f557903caf605785a84f793aaf"
+  },
+  {
+   "id": 19409,
+   "hash": "e9602a7b2644ceeea4f530866983e593b4cb28cf4edd1e791287e288566ca54f"
+  },
+  {
+   "id": 19410,
+   "hash": "9a50ed6ee1972f3e9f2437b9d440047ef8741155e0d139607f5e2db025cf6a07"
+  },
+  {
+   "id": 19411,
+   "hash": "fb390600613cb1d5abb7689eb5f70576864e446d1eee907d4a69d4c40f23f32a"
+  },
+  {
+   "id": 19412,
+   "hash": "0cfa355cc6176ac2a02e24be6c2a80437cad5545aac2ef978ca636aaab186b0b"
+  },
+  {
+   "id": 19413,
+   "hash": "5ee2922e177a7151c8bc230fd60c07cd2795dbba01c9fb17d39c36c69c80a9c0"
+  },
+  {
+   "id": 19414,
+   "hash": "329a08efb913b92909fa43cc234dce6e0c2b8b4862c110c62c38cda02ee2837f"
+  },
+  {
+   "id": 19415,
+   "hash": "b1dda21aa3c5732d9662ea223787d79d04ccdd6b439279fd098856858cac5d14"
+  }
+ ],
+ "log": []
+}
