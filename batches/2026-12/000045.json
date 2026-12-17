@@ -1,0 +1,16 @@
+{
+ "id": 45,
+ "root": "e6b17df4ecdb29aaa48dcbdaa50c982f3a4942e3ea3076d503bfb689ff235ac6",
+ "closed_at": "2026-12-17T16:22:36.079Z",
+ "picks": [
+  {
+   "id": 19360,
+   "hash": "e4283cbf223c041fa41c982e1fbe11b83bd3da8fd32e50d4f62bf49133b1efec"
+  },
+  {
+   "id": 19361,
+   "hash": "a6332b7892c88904277fead7fa395af75de1a42e7a8e914c94f328e3906703c1"
+  }
+ ],
+ "log": []
+}
