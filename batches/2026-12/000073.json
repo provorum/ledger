@@ -1,0 +1,89 @@
+{
+ "id": 73,
+ "root": "5b98d892fc67b5270125fa2d9182f5b0deabeb6f1219477fcbc3bd760c420c1b",
+ "closed_at": "2026-12-19T05:19:14.503Z",
+ "picks": [
+  {
+   "id": 19608,
+   "hash": "e419afbb122d7b0f14a4522ae2b89a6611991aca33977e9fc1213fd0c9c8f6f8"
+  }
+ ],
+ "log": [
+  {
+   "id": 19582,
+   "hash": "c2969ea593407341157fae310783b04af3c52d3c9832d69a2262b32e4e725e3f"
+  },
+  {
+   "id": 19583,
+   "hash": "70bbc478d8518e53b463d7acd8efe57c865873266ded9a60d0e10829f1a146a3"
+  },
+  {
+   "id": 19584,
+   "hash": "6a49ad01e89678552f37d3e6e9dc3805e085a037999f5122fbe8a885527ebe44"
+  },
+  {
+   "id": 19585,
+   "hash": "5fb8f19b2cc7119c618580c2c103cb46de4d1e1ee6da2f0ac9fe4467254fd05f"
+  },
+  {
+   "id": 19586,
+   "hash": "0340941bd1a4852f500efb6b1a5899768b5c9a4678c15bab470e62a70f7b23bd"
+  },
+  {
+   "id": 19587,
+   "hash": "63596d2d50db5cfcb8e79a2d7a510f5ee68e4a174b53e2629d9431034e5eeab3"
+  },
+  {
+   "id": 19588,
+   "hash": "00bc355f3ba45fe9c738c657cfbf4cc7eeb70724082a18204743d0bdff8d1a83"
+  },
+  {
+   "id": 19589,
+   "hash": "9bc0ebbf46e3263c318172d67d5e31eae7327e9369eccee4d10c87da4f01e006"
+  },
+  {
+   "id": 19590,
+   "hash": "e6ca92df83a79d63bfa49cc61699c0aa23ede55c756a610b7f97a3d73c9594a7"
+  },
+  {
+   "id": 19591,
+   "hash": "7c06e3fa7e31a893455c1bfa98d0aefc4a35e098e6ea50f398c53f172f9e0e42"
+  },
+  {
+   "id": 19592,
+   "hash": "6f4906da781f1d3dba3b8d298ddf2b66cae4b992bf2a117ff250dcb7fb89d300"
+  },
+  {
+   "id": 19593,
+   "hash": "2985913b3c4dccfc4a5cf151e8c3fc1a142c6e18e3bfbe92a89f4a86e5d467c2"
+  },
+  {
+   "id": 19594,
+   "hash": "1019e3ac2cf1a9789c9153edf039488f93742e16eee959313d97113c38d83ac9"
+  },
+  {
+   "id": 19595,
+   "hash": "b087275bfb449b95116021c269552eb3e4ab975816ab8cb92bffe944a5ee83c2"
+  },
+  {
+   "id": 19596,
+   "hash": "e7bce02fab91e42a08a321de45ecd18846a64c0e07630f559259df866b9d78bf"
+  },
+  {
+   "id": 19597,
+   "hash": "dc2af10a018e84536bc3f14c67e4100c1d01064d02f1562f5693f1f844cc80b0"
+  },
+  {
+   "id": 19598,
+   "hash": "e21794818a01f6d9da3295f7ff51494386212db41f2a0c21467f89a27493a06c"
+  },
+  {
+   "id": 19599,
+   "hash": "96284acb7d2557d622f7f510a7b671f3e87e93e295d8fe64311855c0cdf73d01"
+  },
+  {
+   "id": 19600,
+   "hash": "b3d70287577551fd5d1abc0b0d251d3ff23d46339ceb9a867d5dc03cf6168811"
+  }
+ ]
+}
